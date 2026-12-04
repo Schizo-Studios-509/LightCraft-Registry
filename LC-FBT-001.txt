@@ -1,0 +1,75 @@
+LC-FBT-001 | lc-Fluting_Backing_Tr4ck | v1.0.0 | Completed | Private Release | 12/04/2026
+-------------- BEGIN PROJECT RECORD --------------
+A. IDENTIFICATION
+Project ID                 : LC-FBT-001
+Project Title              : LightCraft-Fluting_Backing_Tr4ck-001
+Project Type               : LightCraft-Flute_Backing_Track
+Project Version            : 1.0.0
+Date Registered            : 12/04/2026
+Creator / Practitioner     : Mikah David Tanner Smith
+Brand / Publishing Entity  : astrœnergies
+Related Project IDs        :
+
+B. PURPOSE AND SCOPE
+Statement of Intent (SoI)  : "Background for playing flute."
+Project Description        : LightCraft Live Backing
+Intended Use               : for use by Mikah Smith
+Scope / Limitations        :
+
+C. TECHNICAL REFERENCES
+LightCraft Engine Version  : Unknown
+Framework ID / Version     : Unknown
+Protocol ID(s) / Version(s): 1.0.0
+Output Format(s)           : mp4
+Duration / Dimensions      : 00:45
+Technical Record Reference : N/A
+Associated SoundCraft ID   : N/A
+
+D. LIFECYCLE AND STEWARDSHIP
+Lifecycle Status           : REGISTERED
+Access Classification      : INTERNAL
+Release Status             : NOT RELEASED
+Review Status              : NOT REVIEWED
+Date Created               : 08/22/2026
+Date Completed             : 08/22/2026
+Last Modified              : 08/22/2026
+Reviewer / Authority       : Mikah David Tanner Smith
+Review Date                : 12/04/2026
+Review Record Reference    : LC-FBT-001 Review 001
+Consent Record Reference   : LC-FBT-001 Consent 001
+Restrictions / Conditions  : None
+
+E. FILES AND INTEGRITY
+Local Master Location      : /mnt/STORAGE/LIGHTCRAFT HOME/
+Backup / Archive Location  :
+Manifest / Seal Reference  :
+Checksum Algorithm         : SHA-256
+
+File records (repeat as necessary):
+  File Name                : lc-Fluting_Backing_Tr4ck.mp4
+  File Version             : 1.0.0
+  File Role                : MASTER
+  SHA-256                  :
+  Verification Date        :
+
+F. PUBLICATION AND DISPOSITION
+Release Date               : 08/22/2026
+Publication Platform(s)    : Pricately Stored
+Publication URL(s)         : N/A
+Released Version           : N/A
+Copyright / Rights Holder  : astrœnergies - All Rights Reserved.
+License / Usage Terms      : N/A
+Withdrawal Date            :
+Archive / Disposition Date :
+Disposition Authorization  :
+Disposition Record Ref.    :
+
+G. PROJECT VERSION HISTORY
+Version | Date | Change Summary | Author / Authority | Record Reference
+1.0.0 | 12/04/2026 | Registered | Mikah David Tanner Smith | LC-FBT-001 Registration
+--------------------------------------------------------------------------------------------------------
+
+H. NOTES / EXCEPTIONS
+
+
+-------------- END PROJECT RECORD --------------
