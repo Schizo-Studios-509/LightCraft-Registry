@@ -1,0 +1,151 @@
+========================================================================================================
+                  LIGHTCRAFT REGISTRIES
+                    Master Project Log
+========================================================================================================
+
+Registry ID          : LC-REG-MASTER
+Registry Version     : 1.0.0
+Date Established     : 2026-12-04
+Registry Steward     : Mikah David Tanner Smith
+Authority            : Local master storage
+Registry Status      : ACTIVE
+Last Updated         : 2026-12-04 06:35
+Classification       : INTERNAL (proposed)
+
+PURPOSE
+--------------------------------------------------------------------------------------------------------
+This registry is the master index of all LightCraft projects, including works in development, completed works, unpublished works, published works, and archived or dormant works. Registration does not constitute approval for release or use.
+
+REGISTRY RULES
+--------------------------------------------------------------------------------------------------------
+01. Assign or record one unique LightCraft Project ID per project. Preserve any existing assigned ID exactly; never recycle an ID.
+02. Register each project once. Record subsequent versions under its original ID.
+03. Use ISO 8601 dates (YYYY-MM-DD); include a UTC offset for recorded times.
+04. Use NOT RECORDED for unknown values and N/A for inapplicable values.
+05. Keep the local master as the authoritative copy. Backups are secondary.
+06. Record changes, publication, withdrawal and disposition in the event log.
+07. Preserve historical records. If a project is destroyed, retain its registry entry and record only the disposition and verification permitted by policy.
+08. Store sensitive source data, credentials, and restricted technical material separately. Reference authorized locations rather than embedding such data.
+09. A checksum verifies the integrity of a particular file; it does not establish authorship, authorization, safety or the efficacy of a LightCraft work.
+
+CONTROLLED VOCABULARY
+--------------------------------------------------------------------------------------------------------
+Project Type   : RITUAL | SINGLE-FRAME | EXPERIMENTAL | OTHER
+Lifecycle      : REGISTERED | IN DEVELOPMENT | UNDER REVIEW | COMPLETED | DORMANT | ARCHIVED | CANCELLED | DESTROYED
+Release Status : NOT RELEASED | APPROVED FOR RELEASE | PUBLISHED | WITHDRAWN
+Review Status  : NOT REVIEWED | PENDING | APPROVED | CHANGES REQUIRED | REJECTED
+Access Class   : PUBLIC | INTERNAL | RESTRICTED
+Event Type     : REGISTERED | UPDATED | REVIEWED | RELEASED | WITHDRAWN | ARCHIVED | RESTORED | CANCELLED | DESTROYED | CORRECTED | OTHER
+
+========================================================================================================
+SECTION I - PROJECT INDEX
+========================================================================================================
+
+One line per registered project. Update the current summary when status changes.
+Separate fields using " | ". The detailed record is maintained in Section II.
+
+Project ID | Project Title | Current Version | Lifecycle | Release Status | Date Registered
+--------------------------------------------------------------------------------------------------------
+[No projects entered. Replace this line when registering the first project.]
+
+========================================================================================================
+SECTION II - DETAILED PROJECT RECORDS
+========================================================================================================
+
+Copy the following record for each new project. Retain all previously assigned IDs and record the specific engine, framework, and protocol versions actually used, rather than assuming the newest versions were used.
+
+-------------- BEGIN PROJECT RECORD --------------
+A. IDENTIFICATION
+Project ID                 :
+Project Title              :
+Project Type               :
+Project Version            :
+Date Registered            :
+Creator / Practitioner     :
+Brand / Publishing Entity  :
+Related Project IDs        :
+
+B. PURPOSE AND SCOPE
+Statement of Intent (SoI)  :
+Project Description        :
+Intended Use               :
+Scope / Limitations        :
+
+C. TECHNICAL REFERENCES
+LightCraft Engine Version  :
+Framework ID / Version     :
+Protocol ID(s) / Version(s):
+Output Format(s)           :
+Duration / Dimensions      :
+Technical Record Reference :
+Associated SoundCraft ID   :
+
+D. LIFECYCLE AND STEWARDSHIP
+Lifecycle Status           : REGISTERED
+Access Classification      : INTERNAL
+Release Status             : NOT RELEASED
+Review Status              : NOT REVIEWED
+Date Created               :
+Date Completed             :
+Last Modified              :
+Reviewer / Authority       :
+Review Date                :
+Review Record Reference    :
+Consent Record Reference   :
+Restrictions / Conditions  :
+
+E. FILES AND INTEGRITY
+Local Master Location      :
+Backup / Archive Location  :
+Manifest / Seal Reference  :
+Checksum Algorithm         : SHA-256
+
+File records (repeat as necessary):
+  File Name                :
+  File Version             :
+  File Role                : [SOURCE / MASTER / EXPORT / DOCUMENT / OTHER]
+  SHA-256                  :
+  Verification Date        :
+
+F. PUBLICATION AND DISPOSITION
+Release Date               :
+Publication Platform(s)    :
+Publication URL(s)         :
+Released Version           :
+Copyright / Rights Holder  :
+License / Usage Terms      :
+Withdrawal Date            :
+Archive / Disposition Date :
+Disposition Authorization  :
+Disposition Record Ref.    :
+
+G. PROJECT VERSION HISTORY
+Version | Date | Change Summary | Author / Authority | Record Reference
+--------------------------------------------------------------------------------
+
+H. NOTES / EXCEPTIONS
+
+
+-------------- END PROJECT RECORD --------------
+
+========================================================================================================
+SECTION III - REGISTRY EVENT LOG
+========================================================================================================
+
+Append a line for each material event. Do not silently replace earlier entries.
+Corrections should identify the affected entry and preserve the original history.
+
+Date/Time + Offset | Project ID | Event Type | Actor | Details / Record Reference
+--------------------------------------------------------------------------------------------------------
+
+========================================================================================================
+SECTION IV - REGISTRY REVISION HISTORY
+========================================================================================================
+
+Registry Version | Date | Change Summary
+--------------------------------------------------------------------------------------------------------
+1.0.0 | 2026-12-04 | Initial blank registry template established.
+
+========================================================================================================
+                    END OF REGISTRY
+========================================================================================================

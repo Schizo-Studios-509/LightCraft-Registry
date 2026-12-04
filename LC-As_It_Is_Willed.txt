@@ -1,0 +1,74 @@
+-------------- BEGIN PROJECT RECORD --------------
+A. IDENTIFICATION
+Project ID                 : LightCraft (LC-AIIW-PR)
+Project Title              : As It Is Willed
+Project Type               : Private LC Render
+Project Version            : v1.0.0
+Date Registered            : 2026-12-04
+Creator / Practitioner     : Mikah David Tanner          Smith
+Brand / Publishing Entity  : Schizo Studios
+Related Project IDs        :
+
+B. PURPOSE AND SCOPE
+Statement of Intent (SoI)  : Return to Sender
+Project Description        : LightCraft Return to Sender
+Intended Use               : Return to Sender
+Scope / Limitations        :
+
+C. TECHNICAL REFERENCES
+LightCraft Engine Version  : LightCraft_Engine_v🜍🜔☿2.1.py -- LightCraft Engine v🜍🜔☿2.0
+Framework ID / Version     : v1.0.0
+Protocol ID(s) / Version(s): 1.0.0
+Output Format(s)           : .mp4
+Duration / Dimensions      :
+Technical Record Reference :
+Associated SoundCraft ID   :
+
+D. LIFECYCLE AND STEWARDSHIP
+Lifecycle Status           : REGISTERED
+Access Classification      : INTERNAL
+Release Status             : NOT RELEASED
+Review Status              : NOT REVIEWED
+Date Created               : 11/03/2026
+Date Completed             : 11/03/2026
+Last Modified              : 11/03/2026
+Reviewer / Authority       : Mikah David Tanner Smith
+Review Date                : 12/04/2026
+Review Record Reference    : 
+Consent Record Reference   :
+Restrictions / Conditions  : Private Use Only
+
+E. FILES AND INTEGRITY
+Local Master Location      : /mnt/STORAGE/LightCraft_Home/LightCraft-renders-masters/
+Backup / Archive Location  :
+Manifest / Seal Reference  :
+Checksum Algorithm         : SHA-256
+
+File records (repeat as necessary):
+  File Name                : LC-As-It-Is-Willed.mp4
+  File Version             : v1.0.0
+  File Role                : MASTER
+  SHA-256                  :
+  Verification Date        :
+
+F. PUBLICATION AND DISPOSITION
+Release Date               : TBD
+Publication Platform(s)    : Private
+Publication URL(s)         :
+Released Version           :
+Copyright / Rights Holder  : Mikah David Tanner Smith - All Rights Reserved.
+License / Usage Terms      :
+Withdrawal Date            :
+Archive / Disposition Date :
+Disposition Authorization  :
+Disposition Record Ref.    :
+
+G. PROJECT VERSION HISTORY
+Version | Date | Change Summary | Author / Authority | Record Reference
+1.0.0 | 12/04/2026 | Registered | Mikah David Tanner Smith | LC-AIIW-PR
+--------------------------------------------------------------------------------------------------------
+
+H. NOTES / EXCEPTIONS
+
+
+-------------- END PROJECT RECORD --------------
