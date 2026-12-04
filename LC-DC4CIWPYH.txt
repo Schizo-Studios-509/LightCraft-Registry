@@ -1,0 +1,77 @@
+LC-DC4CIWPYH-PR | LightCraft-Death_Cab_For_Cutie-I_Will_Possess_Your_Heart-Private_Release | v1.0.0 | Completed | Private Release | 12/04/2026
+
+
+-------------- BEGIN PROJECT RECORD --------------
+A. IDENTIFICATION
+Project ID                 : LC-DC4CIWPYH-PR
+Project Title              : LightCraft-Death_Cab_For_Cutie-I_Will_Possess_Your_Heart-Private_Release
+Project Type               : Private Release
+Project Version            : v1.0.0
+Date Registered            : 12/04/2026
+Creator / Practitioner     : Mikah David Tanner Smith
+Brand / Publishing Entity  : Schizo Studios
+Related Project IDs        :
+
+B. PURPOSE AND SCOPE
+Statement of Intent (SoI)  : "I will possess your heart."
+Project Description        : LightCraft Rendering
+Intended Use               : Private Use
+Scope / Limitations        : Private Use Only
+
+C. TECHNICAL REFERENCES
+LightCraft Engine Version  : LightCraft_Engine_v🜍🜔☿1.0
+Framework ID / Version     : N/A
+Protocol ID(s) / Version(s): N/A
+Output Format(s)           : mp4
+Duration / Dimensions      : 08:26
+Technical Record Reference : N/A
+Associated SoundCraft ID   : N/A
+
+D. LIFECYCLE AND STEWARDSHIP
+Lifecycle Status           : REGISTERED
+Access Classification      : INTERNAL
+Release Status             : NOT RELEASED
+Review Status              : N/A
+Date Created               : 11/01/2026
+Date Completed             : 11/02/2026
+Last Modified              : 11/01/2026
+Reviewer / Authority       : Mikah Smith
+Review Date                : 11/01/2026
+Review Record Reference    : LC-DC4CIWPYH-PR Review 001
+Consent Record Reference   : LC-DC4CIWPYH-PR Consent 001
+Restrictions / Conditions  : PRIVATE USE ONLY
+
+E. FILES AND INTEGRITY
+Local Master Location      : /mnt/STORAGE/LIGHTCRAFT HOME/LightCraft_renders_masters
+Backup / Archive Location  :
+Manifest / Seal Reference  :
+Checksum Algorithm         : SHA-256
+
+File records (repeat as necessary):
+  File Name                : LC-DC4CIWPYH.mp4
+  File Version             : v1.0.0
+  File Role                : MASTER
+  SHA-256                  :
+  Verification Date        :
+
+F. PUBLICATION AND DISPOSITION
+Release Date               : Private Use Only / Not to be released
+Publication Platform(s)    : N/A
+Publication URL(s)         : N/A
+Released Version           : N/A
+Copyright / Rights Holder  : Mikah David Tanner Smith
+License / Usage Terms      : N/A
+Withdrawal Date            : N/A
+Archive / Disposition Date :
+Disposition Authorization  :
+Disposition Record Ref.    :
+
+G. PROJECT VERSION HISTORY
+Version | Date | Change Summary | Author / Authority | Record Reference
+1.0.0 | 12/04/2026 | Registered | Mikah David Tanner Smith | LC-DC4CIWPYH-PR Registration
+--------------------------------------------------------------------------------------------------------
+
+H. NOTES / EXCEPTIONS
+
+
+-------------- END PROJECT RECORD --------------
