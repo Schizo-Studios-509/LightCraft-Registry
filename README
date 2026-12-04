@@ -1,0 +1,57 @@
+# LightCraft Registry
+
+## Overview
+The **LightCraft Registry** (`LC-REG-MASTER`, v1.0.0) serves as the master index for all LightCraft projects, including works in development, completed works, unpublished works, and archived or dormant works. Registration does not constitute approval for release or use.
+
+## Purpose & Scope
+- **Registry ID**: LC-REG-MASTER
+- **Registry Steward**: Mikah David Tanner Smith
+- **Authority**: Local master storage
+- **Classification**: INTERNAL (proposed)
+- **Status**: ACTIVE (Last Updated: 2026-12-04 06:35)
+
+## Registry Structure
+The registry is maintained in the `LightCraft` file and organized into four primary sections:
+1. **Project Index** (Section I): Summary of all registered projects.
+2. **Detailed Project Records** (Section II): Identification, Purpose, Technical References, Lifecycle, Files, Publication, and History.
+3. **Registry Event Log** (Section III): Material events and corrections.
+4. **Registry Revision History** (Section IV): Changes to the registry template.
+
+## Completed Works Registry
+The following projects are registered and completed within the LightCraft registry:
+
+### 1. As It Is Willed (`LC-AIIW-PR`)
+- **Project Title**: As It Is Willed
+- **Version**: v1.0.0
+- **Creator / Practitioner**: Mikah David Tanner Smith
+- **Brand / Publishing Entity**: Schizo Studios
+- **Date Completed**: 2026-11-03
+- **Date Registered**: 2026-12-04
+- **Lifecycle Status**: REGISTERED (Completed)
+- **Release Status**: NOT RELEASED
+- **Statement of Intent**: Return to Sender
+- **Description**: LightCraft Return to Sender
+- **Output Format**: .mp4
+- **Master File**: `LC-As-It-Is-Willed.mp4` (v1.0.0, MASTER)
+
+## Registry Rules & Controlled Vocabulary
+- **Unique IDs**: Assign one unique Project ID per project; never recycle.
+- **Dates**: Use ISO 8601 (YYYY-MM-DD) with UTC offset.
+- **Lifecycle**: REGISTERED | IN DEVELOPMENT | UNDER REVIEW | COMPLETED | DORMANT | ARCHIVED | CANCELLED | DESTROYED
+- **Release Status**: NOT RELEASED | APPROVED FOR RELEASE | PUBLISHED | WITHDRAWN
+- **Access Class**: PUBLIC | INTERNAL | RESTRICTED
+
+## Stewardship & Integrity
+- **Checksum Algorithm**: SHA-256
+- **Local Master Location**: `/mnt/STORAGE/LightCraft_Home/LightCraft-renders-masters/`
+- **Copyright / Rights Holder**: Mikah David Tanner Smith - All Rights Reserved.
+
+## Files
+- `LightCraft`: Master project log and registry template.
+- `LC-As_It_Is_Willed.txt`: Detailed project record for "As It Is Willed".
+
+## Usage
+- Update the **Project Index** (Section I) in `LightCraft` when status changes.
+- Maintain detailed records in **Section II**.
+- Append events to **Section III**.
+- Do not silently replace earlier entries; preserve historical records.
